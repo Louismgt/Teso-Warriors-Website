@@ -83,6 +83,10 @@ document.addEventListener("DOMContentLoaded", async () => {
       return "images/teams/ateker-fc.jpeg";
     }
 
+    if (normalized.includes("tapoh")) {
+      return "images/teams/tapoh-fc.jpeg";
+    }
+
     return "";
   }
 
@@ -128,11 +132,11 @@ document.addEventListener("DOMContentLoaded", async () => {
       }
 
       const forcedSeasonRecord = {
-        matches_played: 4,
+        matches_played: 5,
         wins: 3,
-        draws: 0,
+        draws: 1,
         losses: 1,
-        points: 9
+        points: 10
       };
 
       if (matchesPlayedElement) {
@@ -175,6 +179,18 @@ document.addEventListener("DOMContentLoaded", async () => {
   /* TWF-FORCED-OFFICIAL-RESULTS-START */
 
   const officialForcedResults = [
+    {
+      id: "forced-tapoh-2026-11-29",
+      fixture_id: null,
+      competition: "North East Regional League",
+      opponent: "Tapoh FC",
+      match_date: "2026-11-29",
+      venue: "Soroti City Stadium, Soroti City",
+      home_away: "away",
+      teso_warriors_score: 1,
+      opponent_score: 1,
+      notes: ""
+    },
     {
       id: "forced-kamet-2026-11-21",
       fixture_id: null,
